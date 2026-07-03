@@ -3,49 +3,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>M&M Events | We Plan. You Celebrate.</title>
-  <meta name="description" content="Luxury event planning for weddings, receptions, and corporate events." />
+  <title>M&M Events | Luxury Event Planning</title>
+  <meta name="description" content="M&M Events designs luxury weddings, corporate occasions, receptions, graduations, and baby showers with modern elegance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/7d4f7e1d4f.js" crossorigin="anonymous"></script>
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html">M&M Events</a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="index.html" class="active">Home</a>
-        <a href="#wedding">Wedding</a>
-        <a href="#corporate">Corporate</a>
-        <a href="#reception">Reception</a>
-        <a href="#enquire">Enquire</a>
+    <div class="site-header__inner">
+      <a class="site-logo" href="index.html" aria-label="M&M Events home">
+        <img src="images/M&M-logo.jpeg" alt="M&M Events logo" />
+        <span>M&amp;M Events</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="wedding.html">Wedding</a></li>
+          <li><a href="corporate.html">Corporate</a></li>
+          <li><a href="reception.html">Reception</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
       </nav>
-      <a class="btn btn-primary" href="#enquire">Book a Consultation</a>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-overlay"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">We Plan. You Celebrate.</p>
-          <h1>Luxury Event Planning for Stylish, Unforgettable Moments</h1>
-          <p class="lead">
-            M&M Events crafts polished celebrations with thoughtful design, refined styling, and seamless coordination for weddings, corporate events, and receptions.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#enquire">Start Enquiry</a>
-            <a class="btn btn-secondary" href="#wedding">View Highlights</a>
-          </div>
-        </div>
-        <div class="hero-card reveal">
-          <img src="images/hero-wedding.jpg" alt="Luxury wedding tablescape with candles and florals" class="hero-image" />
-          <div class="hero-card-content">
-            <h2>Timeless Moments. Perfectly Planned.</h2>
-            <p>Elegant concepts, premium details, and event experiences designed to impress.</p>
+    <section class="section">
+      <div class="page-shell">
+        <div class="surface" style="overflow: hidden;">
+          <div style="display:grid; gap:1.4rem; padding: clamp(1.2rem, 2.8vw, 2rem);">
+            <img src="images/hero-home.jpg" alt="Luxury event table styling with elegant décor and warm lighting" style="width:100%; border-radius: 0.9rem; object-fit:cover; min-height: clamp(260px, 48vw, 520px); max-height: 620px;" />
+            <div style="display:grid; gap:0.9rem;">
+              <p class="small-text" style="letter-spacing:0.12em; text-transform:uppercase; color: var(--color-gold-soft);">Luxury Event Planning</p>
+              <h1>Modern, Elegant Celebrations Crafted with Precision</h1>
+              <p class="lead">At M&amp;M Events, we transform milestones into elevated experiences through refined styling, seamless coordination, and premium guest-focused planning.</p>
+              <div class="flex" style="flex-wrap:wrap; margin-top:0.35rem;">
+                <a class="btn btn-primary" href="wedding.html">Explore Weddings</a>
+                <a class="btn btn-secondary" href="#featured-events">View Featured Events</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -53,113 +52,94 @@
 
     <section class="section">
       <div class="container">
-        <h2>Why Choose M&M Events?</h2>
-        <p class="section-text">We combine creative styling with organized planning so your event feels effortless, premium, and memorable from the first impression to the final send-off.</p>
-        <div class="grid grid-3 icon-grid">
-          <article class="card"><i class="fa-solid fa-gem"></i><span>Luxury styling</span></article>
-          <article class="card"><i class="fa-solid fa-heart"></i><span>Personalized design</span></article>
-          <article class="card"><i class="fa-solid fa-calendar-check"></i><span>Seamless coordination</span></article>
-          <article class="card"><i class="fa-solid fa-seedling"></i><span>Elegant décor</span></article>
-          <article class="card"><i class="fa-solid fa-star"></i><span>Premium execution</span></article>
-          <article class="card"><i class="fa-solid fa-bell-concierge"></i><span>Stress-free planning</span></article>
+        <div class="grid" style="gap: 1.1rem;">
+          <p class="small-text" style="letter-spacing:0.1em; text-transform:uppercase; color: var(--color-gold-soft);">Introduction</p>
+          <h2>About M&amp;M Events</h2>
+          <p>
+            M&amp;M Events is a luxury event planning brand dedicated to delivering unforgettable celebrations with contemporary sophistication and timeless charm.
+            Our team curates each event with intention—from concept creation and mood-board direction to vendor coordination, schedule management, and on-site execution.
+            We combine artistic vision with operational precision so every detail feels cohesive, polished, and effortless.
+          </p>
+          <p>
+            Whether we are designing a romantic wedding, managing a high-level corporate function, or styling an intimate family milestone,
+            our approach centers on excellence, elegance, and personalization. We understand that each client has a unique story,
+            and we proudly translate that story into environments that feel immersive, luxurious, and memorable for every guest.
+          </p>
+          <p>
+            With M&amp;M Events, you can expect elevated design language, thoughtful hospitality flow, and a calm planning experience that allows you to enjoy your occasion while we orchestrate every moving part behind the scenes.
+          </p>
         </div>
       </div>
     </section>
 
-    <section class="section dark" id="wedding">
-      <div class="container feature-split">
-        <div>
-          <p class="eyebrow">Wedding</p>
-          <h2>Elegant weddings with a luxury finish</h2>
-          <p class="section-text">From intimate ceremonies to full-scale receptions, we create wedding moments that feel romantic, refined, and beautifully coordinated.</p>
-        </div>
-        <figure class="feature-image-card reveal">
-          <img src="images/wedding-hero.jpg" alt="Romantic wedding setup with florals and candles" />
-          <figcaption>Wedding experience</figcaption>
-        </figure>
-      </div>
-      <div class="container mini-gallery">
-        <figure class="gallery-item reveal"><img src="images/wedding-1.jpg" alt="Wedding décor detail" /><figcaption>Wedding detail</figcaption></figure>
-        <figure class="gallery-item reveal"><img src="images/wedding-2.jpg" alt="Wedding celebration scene" /><figcaption>Wedding celebration</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="section" id="corporate">
-      <div class="container feature-split reverse">
-        <div>
-          <p class="eyebrow">Corporate</p>
-          <h2>Professional events with a polished presence</h2>
-          <p class="section-text">We design corporate functions that feel sophisticated, organized, and brand-appropriate — ideal for launches, networking events, award nights, and executive gatherings.</p>
-        </div>
-        <figure class="feature-image-card reveal">
-          <img src="images/corporate-hero.jpg" alt="Corporate event with stage lighting and speakers" />
-          <figcaption>Corporate experience</figcaption>
-        </figure>
-      </div>
-      <div class="container mini-gallery">
-        <figure class="gallery-item reveal"><img src="images/corporate-1.jpg" alt="Corporate networking event" /><figcaption>Networking setup</figcaption></figure>
-        <figure class="gallery-item reveal"><img src="images/corporate-2.jpg" alt="Corporate dinner event" /><figcaption>Executive dinner</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="section dark" id="reception">
-      <div class="container feature-split">
-        <div>
-          <p class="eyebrow">Reception</p>
-          <h2>Reception spaces styled for atmosphere and impact</h2>
-          <p class="section-text">Whether it's a formal reception or a celebratory after-party, we focus on lighting, flow, table styling, and atmosphere to create a memorable room.</p>
-        </div>
-        <figure class="feature-image-card reveal">
-          <img src="images/reception-hero.jpg" alt="Luxury reception hall with chandeliers and table settings" />
-          <figcaption>Reception experience</figcaption>
-        </figure>
-      </div>
-      <div class="container mini-gallery">
-        <figure class="gallery-item reveal"><img src="images/reception-1.jpg" alt="Reception table styling" /><figcaption>Table styling</figcaption></figure>
-        <figure class="gallery-item reveal"><img src="images/reception-2.jpg" alt="Reception hall décor" /><figcaption>Venue atmosphere</figcaption></figure>
-      </div>
-    </section>
-
-    <section class="section enquire-section" id="enquire">
-      <div class="container enquire-grid">
-        <div class="enquire-copy">
-          <p class="eyebrow">Enquire</p>
-          <h2>Tell us about your event</h2>
-          <p>Share your vision and we’ll help shape it into a beautifully curated experience.</p>
-          <div class="contact-lines">
-            <p><i class="fa-solid fa-phone"></i> 0759 792062</p>
-            <p><i class="fa-solid fa-envelope"></i> events.atmandm@gmail.com</p>
+    <section class="section" id="featured-events">
+      <div class="container">
+        <div class="flex-between" style="align-items: end; margin-bottom: 1.2rem;">
+          <div class="grid" style="gap: 0.5rem;">
+            <p class="small-text" style="letter-spacing:0.1em; text-transform:uppercase; color: var(--color-gold-soft);">Featured Services</p>
+            <h2>Featured Event Types</h2>
           </div>
         </div>
-        <form class="enquire-form">
-          <label>Name<input type="text" placeholder="Your name" /></label>
-          <label>Email<input type="email" placeholder="Your email" /></label>
-          <label>Event type<select><option>Wedding</option><option>Corporate</option><option>Reception</option></select></label>
-          <label>Message<textarea rows="5" placeholder="Tell us what you’re planning..."></textarea></label>
-          <button class="btn btn-primary" type="submit">Send Enquiry</button>
-        </form>
-      </div>
-    </section>
 
-    <section class="section social-strip">
-      <div class="container social-row">
-        <p>Follow us</p>
-        <div class="social-links">
-          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+        <div class="grid grid-3">
+          <article class="surface" style="padding: 1rem; display:grid; gap:0.9rem;">
+            <img src="images/wedding-hero.jpg" alt="Elegant wedding reception table setting" style="width:100%; aspect-ratio: 16/10; object-fit:cover; border-radius:0.7rem;" />
+            <h3>Wedding</h3>
+            <p>Romantic and meticulously curated wedding experiences designed to feel timeless, graceful, and uniquely personal.</p>
+            <a class="btn btn-primary" href="wedding.html">Learn More</a>
+          </article>
+
+          <article class="surface" style="padding: 1rem; display:grid; gap:0.9rem;">
+            <img src="images/corporate-hero.jpg" alt="Upscale corporate event setup with stage and lighting" style="width:100%; aspect-ratio: 16/10; object-fit:cover; border-radius:0.7rem;" />
+            <h3>Corporate</h3>
+            <p>Professional corporate gatherings executed with structure, brand alignment, and premium atmosphere.</p>
+            <a class="btn btn-primary" href="corporate.html">Learn More</a>
+          </article>
+
+          <article class="surface" style="padding: 1rem; display:grid; gap:0.9rem;">
+            <img src="images/reception-hero.jpg" alt="Luxury reception hall décor with refined table styling" style="width:100%; aspect-ratio: 16/10; object-fit:cover; border-radius:0.7rem;" />
+            <h3>Reception</h3>
+            <p>Elegant reception spaces crafted for comfort, ambiance, and memorable guest interaction.</p>
+            <a class="btn btn-primary" href="reception.html">Learn More</a>
+          </article>
+
+          <article class="surface" style="padding: 1rem; display:grid; gap:0.9rem;">
+            <img src="images/graduation.jpg" alt="Graduation celebration setup with modern décor" style="width:100%; aspect-ratio: 16/10; object-fit:cover; border-radius:0.7rem;" />
+            <h3>Graduation</h3>
+            <p>Stylish graduation celebrations honoring achievement with tailored layouts, décor, and guest-ready presentation.</p>
+          </article>
+
+          <article class="surface" style="padding: 1rem; display:grid; gap:0.9rem;">
+            <img src="images/baby-shower.jpg" alt="Elegant baby shower table décor with soft details" style="width:100%; aspect-ratio: 16/10; object-fit:cover; border-radius:0.7rem;" />
+            <h3>Baby Shower</h3>
+            <p>Warm and elegant baby shower experiences designed to celebrate family milestones with beauty and comfort.</p>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>M&M Events • We Plan. You Celebrate.</p>
-      <p>Luxury event planning for weddings, corporate events, and receptions.</p>
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <a class="site-footer__brand" href="index.html" aria-label="M&M Events home">
+          <img src="images/M&M-logo.jpeg" alt="M&M Events logo" />
+          <span>M&amp;M Events</span>
+        </a>
+
+        <nav class="site-footer__links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="wedding.html">Wedding</a>
+          <a href="corporate.html">Corporate</a>
+          <a href="reception.html">Reception</a>
+        </nav>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 M&amp;M Events. All rights reserved.</p>
+        <p>Luxury Event Planning • Modern Elegance • Exceptional Experiences</p>
+      </div>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
