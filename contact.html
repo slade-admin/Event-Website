@@ -3,35 +3,138 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact | M&M Events</title>
+  <title>Contact & Enquiries | M&M Events</title>
+  <meta name="description" content="Contact M&M Events for luxury wedding, corporate, and reception planning enquiries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html">M&M Events</a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="services.html">Services</a>
-        <a href="gallery.html">Gallery</a>
-        <a href="testimonials.html">Testimonials</a>
-        <a href="contact.html" class="active">Contact</a>
+    <div class="site-header__inner">
+      <a class="site-logo" href="index.html" aria-label="M&M Events home">
+        <img src="images/M&M-logo.jpeg" alt="M&M Events logo" />
+        <span>M&amp;M Events</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="wedding.html">Wedding</a></li>
+          <li><a href="corporate.html">Corporate</a></li>
+          <li><a href="reception.html">Reception</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
       </nav>
-      <a class="btn btn-primary" href="mailto:events.atmandm@gmail.com">Book a Consultation</a>
     </div>
   </header>
-  <main class="page">
-    <div class="container narrow contact-page">
-      <h1>Contact M&M Events</h1>
-      <p class="lead">Ready to plan your next unforgettable celebration? Reach out and let’s bring your vision to life.</p>
-      <div class="card contact-card">
-        <p><strong>Phone:</strong> 0759 792062</p>
-        <p><strong>Email:</strong> events.atmandm@gmail.com</p>
-        <a class="btn btn-primary" href="mailto:events.atmandm@gmail.com">Start Your Consultation</a>
+
+  <main>
+    <section class="section">
+      <div class="page-shell">
+        <div class="grid" style="gap: clamp(1.2rem, 2vw, 2rem);">
+          <div class="text-center grid" style="gap: 0.65rem; justify-items: center;">
+            <p class="small-text" style="letter-spacing: 0.11em; text-transform: uppercase; color: var(--color-gold-soft);">Enquiry & Contact</p>
+            <h1>Let's Plan Your Next Signature Event</h1>
+            <p class="lead" style="margin-inline: auto;">
+              Share your vision with M&amp;M Events and our team will guide you through a polished, stress-free planning journey.
+            </p>
+          </div>
+
+          <div class="grid grid-2" style="align-items: start;">
+            <article class="surface" style="padding: clamp(1rem, 2.5vw, 1.8rem);">
+              <h2 class="mb-4">Send an Enquiry</h2>
+              <form class="grid" style="gap: 0.95rem;" action="#" method="post">
+                <label style="display: grid; gap: 0.45rem; font-weight: 500; color: var(--color-cream);">
+                  Full Name
+                  <input type="text" name="name" placeholder="Enter your full name" required style="width: 100%; min-height: 3rem; border-radius: 0.7rem; border: 1px solid rgba(212, 166, 74, 0.3); background: rgba(255, 255, 255, 0.02); color: var(--color-text); padding: 0.75rem 0.9rem; outline: none; transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;" onfocus="this.style.borderColor='var(--color-gold-soft)';this.style.boxShadow='0 0 0 3px rgba(212,166,74,0.16)';this.style.background='rgba(255,255,255,0.04)'" onblur="this.style.borderColor='rgba(212, 166, 74, 0.3)';this.style.boxShadow='none';this.style.background='rgba(255,255,255,0.02)'" />
+                </label>
+
+                <label style="display: grid; gap: 0.45rem; font-weight: 500; color: var(--color-cream);">
+                  Email Address
+                  <input type="email" name="email" placeholder="name@example.com" required style="width: 100%; min-height: 3rem; border-radius: 0.7rem; border: 1px solid rgba(212, 166, 74, 0.3); background: rgba(255, 255, 255, 0.02); color: var(--color-text); padding: 0.75rem 0.9rem; outline: none; transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;" onfocus="this.style.borderColor='var(--color-gold-soft)';this.style.boxShadow='0 0 0 3px rgba(212,166,74,0.16)';this.style.background='rgba(255,255,255,0.04)'" onblur="this.style.borderColor='rgba(212, 166, 74, 0.3)';this.style.boxShadow='none';this.style.background='rgba(255,255,255,0.02)'" />
+                </label>
+
+                <label style="display: grid; gap: 0.45rem; font-weight: 500; color: var(--color-cream);">
+                  Phone Number
+                  <input type="tel" name="phone" placeholder="Enter your phone number" style="width: 100%; min-height: 3rem; border-radius: 0.7rem; border: 1px solid rgba(212, 166, 74, 0.3); background: rgba(255, 255, 255, 0.02); color: var(--color-text); padding: 0.75rem 0.9rem; outline: none; transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;" onfocus="this.style.borderColor='var(--color-gold-soft)';this.style.boxShadow='0 0 0 3px rgba(212,166,74,0.16)';this.style.background='rgba(255,255,255,0.04)'" onblur="this.style.borderColor='rgba(212, 166, 74, 0.3)';this.style.boxShadow='none';this.style.background='rgba(255,255,255,0.02)'" />
+                </label>
+
+                <label style="display: grid; gap: 0.45rem; font-weight: 500; color: var(--color-cream);">
+                  Event Type
+                  <select name="event_type" required style="width: 100%; min-height: 3rem; border-radius: 0.7rem; border: 1px solid rgba(212, 166, 74, 0.3); background: rgba(255, 255, 255, 0.02); color: var(--color-text); padding: 0.75rem 0.9rem; outline: none; transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;" onfocus="this.style.borderColor='var(--color-gold-soft)';this.style.boxShadow='0 0 0 3px rgba(212,166,74,0.16)';this.style.background='rgba(255,255,255,0.04)'" onblur="this.style.borderColor='rgba(212, 166, 74, 0.3)';this.style.boxShadow='none';this.style.background='rgba(255,255,255,0.02)'">
+                    <option value="">Select event type</option>
+                    <option value="wedding">Wedding</option>
+                    <option value="corporate">Corporate</option>
+                    <option value="reception">Reception</option>
+                    <option value="graduation">Graduation</option>
+                    <option value="baby-shower">Baby Shower</option>
+                  </select>
+                </label>
+
+                <label style="display: grid; gap: 0.45rem; font-weight: 500; color: var(--color-cream);">
+                  Event Date (Optional)
+                  <input type="date" name="event_date" style="width: 100%; min-height: 3rem; border-radius: 0.7rem; border: 1px solid rgba(212, 166, 74, 0.3); background: rgba(255, 255, 255, 0.02); color: var(--color-text); padding: 0.75rem 0.9rem; outline: none; transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;" onfocus="this.style.borderColor='var(--color-gold-soft)';this.style.boxShadow='0 0 0 3px rgba(212,166,74,0.16)';this.style.background='rgba(255,255,255,0.04)'" onblur="this.style.borderColor='rgba(212, 166, 74, 0.3)';this.style.boxShadow='none';this.style.background='rgba(255,255,255,0.02)'" />
+                </label>
+
+                <label style="display: grid; gap: 0.45rem; font-weight: 500; color: var(--color-cream);">
+                  Tell Us About Your Event
+                  <textarea name="message" rows="6" placeholder="Share your vision, guest count, venue preferences, and any key details..." required style="width: 100%; border-radius: 0.7rem; border: 1px solid rgba(212, 166, 74, 0.3); background: rgba(255, 255, 255, 0.02); color: var(--color-text); padding: 0.85rem 0.9rem; outline: none; resize: vertical; min-height: 8rem; transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;" onfocus="this.style.borderColor='var(--color-gold-soft)';this.style.boxShadow='0 0 0 3px rgba(212,166,74,0.16)';this.style.background='rgba(255,255,255,0.04)'" onblur="this.style.borderColor='rgba(212, 166, 74, 0.3)';this.style.boxShadow='none';this.style.background='rgba(255,255,255,0.02)'"></textarea>
+                </label>
+
+                <div class="mt-4">
+                  <button class="btn btn-primary" type="submit">Submit Enquiry</button>
+                </div>
+              </form>
+            </article>
+
+            <div class="grid" style="gap: 1rem;">
+              <article class="surface" style="padding: clamp(1rem, 2.5vw, 1.6rem);">
+                <h2 class="mb-4">Contact Details</h2>
+                <div class="grid" style="gap: 0.75rem;">
+                  <p><strong style="color: var(--color-cream);">Email:</strong> events.atmandm@gmail.com</p>
+                  <p><strong style="color: var(--color-cream);">Phone:</strong> +44 759 792 062</p>
+                  <p><strong style="color: var(--color-cream);">Location:</strong> London, United Kingdom</p>
+                </div>
+              </article>
+
+              <article class="surface" style="padding: clamp(1rem, 2.5vw, 1.6rem);">
+                <h2 class="mb-4">Connect With Us</h2>
+                <p class="mb-4">Follow our latest event highlights and behind-the-scenes moments.</p>
+                <div class="social-links" aria-label="Social media links">
+                  <a href="#" aria-label="Instagram" title="Instagram">IG</a>
+                  <a href="#" aria-label="Facebook" title="Facebook">FB</a>
+                  <a href="#" aria-label="Pinterest" title="Pinterest">PT</a>
+                  <a href="#" aria-label="LinkedIn" title="LinkedIn">IN</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <a class="site-footer__brand" href="index.html" aria-label="M&M Events home">
+          <img src="images/M&M-logo.jpeg" alt="M&M Events logo" />
+          <span>M&amp;M Events</span>
+        </a>
+        <nav class="site-footer__links" aria-label="Footer navigation">
+          <a href="index.html">Home</a>
+          <a href="wedding.html">Wedding</a>
+          <a href="corporate.html">Corporate</a>
+          <a href="reception.html">Reception</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© 2026 M&amp;M Events. All rights reserved.</p>
+        <p>Luxury Event Planning • Curated Experiences</p>
       </div>
     </div>
-  </main>
-  <script src="script.js"></script>
+  </footer>
 </body>
 </html>
