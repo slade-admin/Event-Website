@@ -17,7 +17,12 @@
         <img src="images/M&M-logo.jpeg" alt="M&M Events logo" />
         <span>M&amp;M Events</span>
       </a>
-      <nav class="site-nav" aria-label="Main navigation">
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="main-navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="main-navigation" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="wedding.html" class="active">Wedding</a></li>
@@ -33,12 +38,14 @@
     <section class="section">
       <div class="page-shell">
         <div class="surface" style="overflow:hidden;">
-          <div style="display:grid; gap:1.2rem; padding:clamp(1.2rem,2.8vw,2rem);">
-            <img src="images/hero-wedding.jpg" alt="Luxury wedding hero with floral styling and candlelight" style="width:100%; border-radius:0.9rem; object-fit:cover; min-height:clamp(260px,45vw,520px); max-height:620px;" />
-            <div class="grid" style="gap:0.7rem;">
+          <div style="padding:clamp(1.2rem,2.8vw,2rem);">
+            <div class="hero-overlay">
+              <img src="images/hero-wedding.jpg" alt="Luxury wedding hero with floral styling and candlelight" style="min-height:clamp(320px,45vw,560px); max-height:620px;" />
+              <div class="hero-overlay__content">
               <p class="small-text" style="letter-spacing:0.1em; text-transform:uppercase; color:var(--color-gold-soft);">Wedding Events</p>
               <h1>Wedding Planning with Timeless Elegance</h1>
               <p class="lead">From intimate vows to grand celebrations, M&amp;M Events delivers polished wedding experiences with style, warmth, and flawless orchestration.</p>
+              </div>
             </div>
           </div>
         </div>

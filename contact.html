@@ -10,14 +10,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body class="contact-page">
   <header class="site-header">
     <div class="site-header__inner">
       <a class="site-logo" href="index.html" aria-label="M&M Events home">
         <img src="images/M&M-logo.jpeg" alt="M&M Events logo" />
         <span>M&amp;M Events</span>
       </a>
-      <nav class="site-nav" aria-label="Main navigation">
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="main-navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="main-navigation" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="wedding.html">Wedding</a></li>
@@ -93,8 +98,8 @@
                 <h2 class="mb-4">Contact Details</h2>
                 <div class="grid" style="gap: 0.75rem;">
                   <p><strong style="color: var(--color-cream);">Email:</strong> events.atmandm@gmail.com</p>
-                  <p><strong style="color: var(--color-cream);">Phone:</strong> +44 759 792 062</p>
-                  <p><strong style="color: var(--color-cream);">Location:</strong> London, United Kingdom</p>
+                  <p><strong style="color: var(--color-cream);">Phone:</strong> +254 759 792 062</p>
+                  <p><strong style="color: var(--color-cream);">Location:</strong> Nairobi, Kenya</p>
                 </div>
               </article>
 
@@ -102,10 +107,28 @@
                 <h2 class="mb-4">Connect With Us</h2>
                 <p class="mb-4">Follow our latest event highlights and behind-the-scenes moments.</p>
                 <div class="social-links" aria-label="Social media links">
-                  <a href="#" aria-label="Instagram" title="Instagram">IG</a>
-                  <a href="#" aria-label="Facebook" title="Facebook">FB</a>
-                  <a href="#" aria-label="Pinterest" title="Pinterest">PT</a>
-                  <a href="#" aria-label="LinkedIn" title="LinkedIn">IN</a>
+                  <a href="#" aria-label="Instagram" title="Instagram">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none">
+                      <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2" />
+                      <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
+                      <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
+                    </svg>
+                  </a>
+                  <a href="#" aria-label="Facebook" title="Facebook">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                      <path d="M14 8.5h2V5.2c-.35-.05-1.55-.15-2.95-.15-2.9 0-4.9 1.8-4.9 5.1V13H5v3.7h3.15V24h3.85v-7.3h3.05l.5-3.7H12v-2.5c0-1.05.3-2 2-2Z" />
+                    </svg>
+                  </a>
+                  <a href="#" aria-label="Pinterest" title="Pinterest">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                      <path d="M12.1 2C6.6 2 3 5.8 3 10.2c0 2.1 1.2 4.7 3.1 5.5.3.1.5.05.6-.25.05-.2.35-1.35.45-1.75.05-.2.03-.35-.12-.55-.65-.8-1.15-1.8-1.15-3.25 0-3.1 2.35-6.05 6.35-6.05 3.45 0 5.85 2.35 5.85 5.7 0 3.75-1.9 6.35-4.35 6.35-1.35 0-2.35-1.1-2.05-2.5.4-1.65 1.15-3.45 1.15-4.65 0-1.05-.55-1.95-1.75-1.95-1.4 0-2.5 1.45-2.5 3.35 0 1.2.4 2.05.4 2.05s-1.35 5.75-1.6 6.8c-.3 1.25-.2 3-.05 4.15h.15c.6-.9 1.35-2.3 1.7-3.55.15-.65.85-3.3.85-3.3.45.85 1.7 1.55 3.05 1.55 4 0 6.9-3.7 6.9-8.3C20 5.55 16.75 2 12.1 2Z" />
+                    </svg>
+                  </a>
+                  <a href="#" aria-label="LinkedIn" title="LinkedIn">
+                    <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                      <path d="M4.98 3.5C4.98 4.9 3.85 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1s2.48 1.1 2.48 2.5ZM.35 8h4.3v14H.35V8Zm7.05 0h4.1v1.9h.05c.6-1.1 2-2.25 4.1-2.25 4.4 0 5.2 2.9 5.2 6.65V22h-4.3v-6.8c0-1.65-.05-3.75-2.3-3.75-2.3 0-2.65 1.8-2.65 3.6V22H7.4V8Z" />
+                    </svg>
+                  </a>
                 </div>
               </article>
             </div>

@@ -18,7 +18,13 @@
         <span>M&amp;M Events</span>
       </a>
 
-      <nav class="site-nav" aria-label="Main navigation">
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-controls="main-navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="main-navigation" aria-label="Main navigation">
         <ul>
           <li><a href="index.html" class="active">Home</a></li>
           <li><a href="wedding.html">Wedding</a></li>
@@ -34,15 +40,17 @@
     <section class="section">
       <div class="page-shell">
         <div class="surface" style="overflow: hidden;">
-          <div style="display:grid; gap:1.4rem; padding: clamp(1.2rem, 2.8vw, 2rem);">
-            <img src="images/hero-home.jpg" alt="Luxury event table styling with elegant décor and warm lighting" style="width:100%; border-radius: 0.9rem; object-fit:cover; min-height: clamp(260px, 48vw, 520px); max-height: 620px;" />
-            <div style="display:grid; gap:0.9rem;">
+          <div style="padding: clamp(1.2rem, 2.8vw, 2rem);">
+            <div class="hero-overlay">
+              <img src="images/hero-home.jpg" alt="Luxury event table styling with elegant décor and warm lighting" style="min-height: clamp(320px, 52vw, 620px); max-height: 620px;" />
+              <div class="hero-overlay__content">
               <p class="small-text" style="letter-spacing:0.12em; text-transform:uppercase; color: var(--color-gold-soft);">Luxury Event Planning</p>
               <h1>Modern, Elegant Celebrations Crafted with Precision</h1>
               <p class="lead">At M&amp;M Events, we transform milestones into elevated experiences through refined styling, seamless coordination, and premium guest-focused planning.</p>
               <div class="flex" style="flex-wrap:wrap; margin-top:0.35rem;">
                 <a class="btn btn-primary" href="wedding.html">Explore Weddings</a>
                 <a class="btn btn-secondary" href="#featured-events">View Featured Events</a>
+              </div>
               </div>
             </div>
           </div>
