@@ -1,40 +1,33 @@
-# M&M Events Website
+# Ken Plumbers Limited Website
 
-A luxury event planning website for **M&M Events**, built with plain **HTML, CSS, and JavaScript**. The site is designed to present a polished, elegant brand experience for weddings, baby showers, graduations, birthdays, corporate events, and custom celebrations.
+A conversion-focused static website for **Ken Plumbers Limited** in Mombasa, Kenya.
 
 ## Live pages
 
-- `index.html` — Home
-- `about.html` — About
-- `services.html` — Services
-- `gallery.html` — Gallery
-- `testimonials.html` — Testimonials
-- `contact.html` — Contact
+- `index.html` — Home / primary conversion page
+- `wedding.html` — Residential plumbing services
+- `corporate.html` — Commercial plumbing services
+- `reception.html` — Emergency plumbing services
+- `contact.html` — Contact and quote request form
 
 ## Features
 
-- Luxury black-and-gold visual style
-- Responsive layout for desktop and mobile
-- Static HTML pages with no framework dependency
-- Real imagery loaded from local files in `images/`
-- Elegant iconography using Font Awesome
-- Smooth scrolling and polished section layout
+- Clear conversion paths (call now, request quote, directions)
+- Mobile-friendly multi-page layout
+- Service-specific pages for residential, commercial, and emergency jobs
+- Trust-focused messaging with local business details
+- Built with plain HTML, CSS, and JavaScript
 
 ## Project structure
 
 ```text
 Event-Website/
 ├── index.html
-├── about.html
-├── services.html
-├── gallery.html
-├── testimonials.html
+├── wedding.html
+├── corporate.html
+├── reception.html
 ├── contact.html
 ├── styles.css
 ├── script.js
 └── images/
-    ├── hero.jpg
-    ├── wedding.jpg
-    ├── corporate.jpg
-    ├── birthday.jpg
-    └── reception.jpg
+```
